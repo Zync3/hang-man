@@ -1,0 +1,108 @@
+body {
+    font-family: sans-serif;
+  text-align: center;
+  background-color: #f4f4f4;
+  padding: 20px;
+}
+
+#wordDisplay {
+  font-size: 32px;
+  margin-bottom: 20px;
+  letter-spacing: 10px;
+}
+
+#HangmanBodyParts {
+  position: relative;
+  width: 300px;
+  height: 300px;
+  margin: 0 auto 30px auto;
+  background-color: #ddd;
+}
+
+.hangman_head,
+.hangman_body,
+.hangman_leftArm,
+.hangman_rightArm,
+.hangman_leftFoot,
+.hangman_rightFoot {
+  display: none;
+  position: absolute;
+  background-color: black;
+}
+
+.hangman_head {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  top: 20px;
+  left: 125px;
+}
+
+.hangman_body {
+  width: 10px;
+  height: 100px;
+  top: 70px;
+  left: 145px;
+}
+
+.hangman_leftArm, .hangman_rightArm {
+  width: 70px;
+  height: 10px;
+  top: 90px;
+}
+
+.hangman_leftArm {
+  left: 75px;
+  transform: rotate(45deg);
+  transform-origin: right;
+}
+
+.hangman_rightArm {
+  left: 155px;
+  transform: rotate(-45deg);
+  transform-origin: left;
+}
+
+.hangman_leftFoot, .hangman_rightFoot {
+  width: 70px;
+  height: 10px;
+  top: 170px;
+}
+
+.hangman_leftFoot {
+  left: 75px;
+  transform: rotate(-45deg);
+  transform-origin: right;
+}
+
+.hangman_rightFoot {
+  left: 155px;
+  transform: rotate(45deg);
+  transform-origin: left;
+}
+
+#letters {
+  margin-top: 20px;
+}
+
+.row {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+.letters {
+  width: 50px;
+  height: 50px;
+  background-color: #eee;
+  font-size: 30px;
+  margin: 3px;
+  line-height: 30px;
+  cursor: pointer;
+  border-radius: 4px;
+  user-select: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
